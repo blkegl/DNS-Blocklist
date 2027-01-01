@@ -4,9 +4,6 @@ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/ultimate-onlyd
 # Threat Intelligence Feed
 # https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif-onlydomains.txt
 
-# Pop-Up Ads
-https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/popupads-onlydomains.txt
-
 # URL Shorteners
 https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/urlshortener-onlydomains.txt
 
@@ -49,6 +46,15 @@ https://blocklistproject.github.io/Lists/alt-version/abuse-nl.txt
 # Blocklist Project Ads 
 https://blocklistproject.github.io/Lists/alt-version/ads-nl.txt
 
+# Blocklist Project Crypto
+https://blocklistproject.github.io/Lists/alt-version/crypto-nl.txt
+
+# Blocklist Project Fraud
+https://blocklistproject.github.io/Lists/alt-version/fraud-nl.txt
+
+# Blocklist Project Gambling
+https://blocklistproject.github.io/Lists/alt-version/gambling-nl.txt
+
 # Blocklist Project Malware
 https://blocklistproject.github.io/Lists/alt-version/malware-nl.txt
 
@@ -71,13 +77,25 @@ https://blocklistproject.github.io/Lists/alt-version/tiktok-nl.txt
 https://blocklistproject.github.io/Lists/alt-version/tracking-nl.txt
 
 # Phishing Army
-# https://phishing.army/download/phishing_army_blocklist_extended.txt
+https://phishing.army/download/phishing_army_blocklist_extended.txt
+
+# Android Tracking
+https://perflyst.github.io/PiHoleBlocklist/android-tracking.txt
+
+# Android Security Hosts
+https://raw.githubusercontent.com/furkun/AndroidSecurityHosts/main/hosts
 
 # First-Party Trackers
 https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt
 
+# Google
+https://raw.githubusercontent.com/kowith337/PersonalFilterListCollection/master/hosts/hosts_google_adservice_id.txt
+
 # Dandelion Sprout's Anti-Malware List
 https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareDomains.txt
+
+# No Tracking
+https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-blocklist.txt
 
 # EasyPrivacy 3rd-Party
 https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/EasyPrivacy3rdParty.txt
