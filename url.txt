@@ -56,7 +56,7 @@ https://blocklistproject.github.io/Lists/alt-version/fraud-nl.txt
 https://blocklistproject.github.io/Lists/alt-version/gambling-nl.txt
 
 # Blocklist Project Malware
-https://blocklistproject.github.io/Lists/alt-version/malware-nl.txt
+# https://blocklistproject.github.io/Lists/alt-version/malware-nl.txt
 
 # Blocklist Project Phishing
 https://blocklistproject.github.io/Lists/alt-version/phishing-nl.txt
